@@ -12,7 +12,7 @@ This repo is public, and so is this file. Don't put private notes here.
 
 ## Layout
 
-- `index.html`: all content. One `<section>` per heading (About, Research, Talks, Writing).
+- `index.html`: all content. One `<section>` per heading.
 - `style.css`: all styling. Color variables are at the top: light mode first, then dark mode under `prefers-color-scheme`.
 - `files/`: PDFs the page links to. Short lowercase names, hyphens instead of spaces.
 - `README.md`: how to edit, attach files and publish.
