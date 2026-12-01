@@ -109,6 +109,15 @@ li::marker {
   color: var(--muted);
 }
 
+/* Several items under one entry (e.g. two posters from one project) */
+li > ul {
+  margin-top: 0.5rem;
+}
+
+li > ul > li:last-child {
+  margin-bottom: 0;
+}
+
 strong {
   font-weight: 600;
 }
